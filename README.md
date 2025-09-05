@@ -1,4 +1,10 @@
 <img width="1350" height="643" alt="image" src="https://github.com/user-attachments/assets/577ce183-8ea5-414b-9c66-4d154433bb57" />
+<img width="1339" height="593" alt="image" src="https://github.com/user-attachments/assets/c6463751-38bc-4049-9cc1-c14a30b4806f" />
+<img width="1346" height="546" alt="image" src="https://github.com/user-attachments/assets/3288e4da-7330-4e27-a7e8-5af77061e42e" />
+<img width="1351" height="449" alt="image" src="https://github.com/user-attachments/assets/27818d71-3869-4fb5-a3cb-c302c6062910" />
+
+
+
 
 
 # EventSphere 🎉
