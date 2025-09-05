@@ -1,3 +1,6 @@
+<img width="1350" height="643" alt="image" src="https://github.com/user-attachments/assets/577ce183-8ea5-414b-9c66-4d154433bb57" />
+
+
 # EventSphere 🎉
 
 A modern, responsive event discovery and management platform built with Next.js 14, TypeScript, and Tailwind CSS. EventSphere helps users discover amazing events, from concerts to conferences, with a beautiful and intuitive interface.
@@ -100,30 +103,7 @@ eventsphere/
 - **StatsSection**: Platform statistics display
 - **Header/Footer**: Navigation and site information
 
-## 🌐 Deployment
 
-### Vercel (Recommended)
-
-1. **Push to GitHub**
-   ```bash
-   git add .
-   git commit -m "Initial commit"
-   git push origin main
-   ```
-
-2. **Deploy on Vercel**
-   - Go to [vercel.com](https://vercel.com)
-   - Import your GitHub repository
-   - Vercel will automatically detect Next.js and deploy
-   - Your site will be live at `https://your-project.vercel.app`
-
-### Other Platforms
-
-The app can also be deployed on:
-- Netlify
-- Railway
-- DigitalOcean App Platform
-- AWS Amplify
 
 ## 🎯 Features Overview
 
