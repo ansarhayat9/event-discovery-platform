@@ -1,0 +1,36 @@
+<!-- Hero Banner Component -->
+<section class="hero-banner relative min-h-screen flex items-center justify-center overflow-hidden" role="banner">
+  <!-- Background Elements -->
+  <div class="hero-bg absolute inset-0">
+    <div class="floating-element absolute top-20 left-10 w-32 h-32 rounded-full glass animate-float opacity-30"></div>
+    <div class="floating-element absolute top-40 right-20 w-24 h-24 rounded-full glass animate-float opacity-20" style="animation-delay: 2s;"></div>
+    <div class="floating-element absolute bottom-32 left-1/4 w-40 h-40 rounded-full glass animate-float opacity-25" style="animation-delay: 4s;"></div>
+  </div>
+
+  <!-- Hero Content -->
+  <div class="hero-content relative z-10 text-center max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h1 class="hero-headline text-4xl sm:text-5xl lg:text-6xl font-bold text-foreground mb-6 animate-slide-up">
+      Discover <span class="neon-text">Upcoming Events</span>
+    </h1>
+    <p class="hero-subtitle text-lg sm:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto animate-slide-up" style="animation-delay: 0.2s;">
+      Connect with amazing experiences, network with like-minded people, and create unforgettable memories at events tailored just for you.
+    </p>
+    
+    <!-- CTA Buttons -->
+    <div class="hero-cta flex flex-col sm:flex-row gap-4 justify-center items-center animate-slide-up" style="animation-delay: 0.4s;">
+      <button class="cta-primary px-8 py-4 rounded-lg gradient-orange-glow text-white font-semibold text-lg transition-all duration-300 hover:scale-105 focus:ring-4 focus:ring-primary/50 focus:outline-none">
+        Explore Events
+      </button>
+      <button class="cta-secondary px-8 py-4 rounded-lg glass text-foreground font-semibold text-lg transition-all duration-300 hover:neon-glow focus:ring-4 focus:ring-primary/50 focus:outline-none">
+        Create Event
+      </button>
+    </div>
+  </div>
+
+  <!-- Scroll Indicator -->
+  <div class="scroll-indicator absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+    <svg class="w-6 h-6 text-muted-foreground" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+    </svg>
+  </div>
+</section>

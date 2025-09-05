@@ -1,0 +1,54 @@
+{
+  "aurora-background": {
+    "description": "Slow-moving gradient aurora effect",
+    "layers": [
+      {
+        "name": "gradient-base",
+        "type": "shape",
+        "properties": "Large elliptical gradient (orange to red)",
+        "animation": "Slow rotation and scale (20s duration)"
+      },
+      {
+        "name": "gradient-overlay",
+        "type": "shape",
+        "properties": "Secondary gradient layer (red to orange)",
+        "animation": "Counter-rotation and position shift"
+      },
+      {
+        "name": "particle-layer",
+        "type": "shape",
+        "properties": "Small glowing particles",
+        "animation": "Random floating motion with opacity changes"
+      }
+    ],
+    "duration": "20 seconds",
+    "easing": "ease-in-out",
+    "loop": true
+  },
+  "floating-elements": {
+    "description": "Subtle floating geometric shapes for hero section",
+    "layers": [
+      {
+        "name": "main-shape",
+        "type": "shape",
+        "properties": "Abstract geometric form with glass effect",
+        "animation": "Gentle Y-axis movement (-15px to +10px)"
+      },
+      {
+        "name": "glow-effect",
+        "type": "effect",
+        "properties": "Orange glow with opacity variation",
+        "animation": "Pulsing brightness (0.8 to 1.1)"
+      },
+      {
+        "name": "rotation-subtle",
+        "type": "transform",
+        "properties": "Minimal rotation (-1deg to +1deg)",
+        "animation": "Slow oscillation"
+      }
+    ],
+    "duration": "6 seconds",
+    "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+    "loop": true
+  }
+}

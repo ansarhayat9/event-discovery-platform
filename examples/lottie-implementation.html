@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EventSphere Lottie Animations</title>
+  <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+</head>
+<body>
+  <!-- Lottie Aurora Background -->
+  <lottie-player
+    id="aurora-animation"
+    src="/animations/aurora-background.json"
+    background="transparent"
+    speed="0.5"
+    style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1;"
+    loop
+    autoplay>
+  </lottie-player>
+
+  <!-- Lottie Hero Illustration -->
+  <lottie-player
+    id="hero-float"
+    src="/animations/floating-elements.json"
+    background="transparent"
+    speed="0.8"
+    style="width: 400px; height: 300px;"
+    loop
+    autoplay>
+  </lottie-player>
+
+  <!-- CSS Fallback Implementation -->
+  <script>
+    // Feature detection and fallback
+    function initAnimations() {
+      const supportsLottie = typeof LottiePlayer !== 'undefined';
+      
+      if (!supportsLottie) {
+        // Fallback to CSS animations
+        document.body.classList.add('css-animations-fallback');
+        
+        // Create CSS aurora background
+        const auroraDiv = document.createElement('div');
+        auroraDiv.className = 'aurora-background gpu-accelerated';
+        document.body.prepend(auroraDiv);
+        
+        // Apply CSS floating animation to hero elements
+        const heroElements = document.querySelectorAll('.hero-illustration');
+        heroElements.forEach(el => {
+          el.classList.add('gpu-accelerated');
+        });
+      }
+    }
+
+    // Initialize on DOM ready
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initAnimations);
+    } else {
+      initAnimations();
+    }
+
+    // Intersection Observer for scroll animations
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+        }
+      });
+    }, observerOptions);
+
+    // Observe elements for scroll animations
+    document.querySelectorAll('.animate-on-scroll').forEach(el => {
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
